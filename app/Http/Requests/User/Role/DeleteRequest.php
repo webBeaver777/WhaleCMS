@@ -1,0 +1,15 @@
+<?php
+
+declare(strict_types=1);
+
+namespace App\Http\Requests\User\Role;
+
+use App\Http\Requests\AbstractAdminRequest;
+
+class DeleteRequest extends AbstractAdminRequest
+{
+    public function authorize(): bool
+    {
+        return $this->getACL()->admins()->isAllowAdminsDelete($this->getCurrentUser());
+    }
+}

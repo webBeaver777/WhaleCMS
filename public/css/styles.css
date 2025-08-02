@@ -1,0 +1,475 @@
+.wrapper {
+    min-height: 100vh;
+    height: auto !important;
+}
+.footer {
+    display: none;
+}
+.sidebar:before,
+.off-canvas-sidebar:before {
+    top: -4px;
+}
+.sidebar .nav li > a {
+    display: flex !important;
+    align-items: center;
+}
+.sidebar .nav li > a > p {
+    width: 100%;
+}
+.sidebar .nav li > a > span.badge {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: auto;
+    margin-bottom: 0;
+    background-color: #ec250d;
+}
+#color-table span.badge {
+    background-color: #ec250d;
+}
+.off-canvas-sidebar .nav .caret, .sidebar .nav .caret {
+    top: 18px!important;
+}
+.msg-single {
+    max-width: 70%;
+}
+.msg-admin {
+    margin-left: auto;
+}
+.msg-remove {
+    pointer-events: none;
+    opacity: 0;
+    transition: .3s ease;
+}
+.msg-single:hover .msg-remove {
+    pointer-events: auto;
+    opacity: 1;
+}
+.author-img {
+    min-width: 30px;
+    width: 30px;
+    height: 30px;
+}
+.author-img img {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+}
+.close {
+    opacity: 1!important;
+}
+.close>span:not(.sr-only) {
+    color: #ec250d!important;
+    font-size: 22px!important;
+}
+.search-col {
+    display: flex;
+    align-items: center;
+    min-width: 250px;
+}
+.search-col form {
+    display: grid;
+    grid-template-columns: 70% auto;
+    grid-column-gap: 15px;
+    width: 100%;
+    max-width: 304px;
+}
+.search-col input[type="submit"] {
+    margin: 0;
+    padding: 11px 0;
+}
+.search-col input {
+    font-size: 14px;
+    width: 100%;
+    height: 41px;
+}
+.row.ticket-folders .tickets-btn {
+    padding-right: 5px;
+    padding-left: 15px;
+}
+#colorbox {
+    background-color: #2b3b4e;
+    border-radius: 10px;
+    box-shadow: 0 16px 16px -10px rgba(34,47,62,.15), 0 0 40px 1px rgba(34,47,62,.15);
+    position: relative;
+    z-index: 10000;
+    overflow: hidden;
+    height: 75vh!important;
+}
+#colorbox::before {
+    display: block;
+    width: 100%;
+    padding: 8px 16px;
+    content: 'File Manager';
+    font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen-Sans,Ubuntu,Cantarell,"Helvetica Neue",sans-serif;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.3;
+    margin: 0;
+    text-transform: none;
+    color: #fff;
+}
+
+#cboxWrapper,
+#cboxContent,
+#cboxLoadedContent {
+    height: calc(74vh - 34px)!important;
+}
+
+#cboxLoadedContent iframe {
+    width: 100%;
+    min-height: 60vh;
+}
+
+#cboxClose {
+    width: 34px;
+    height: 34px;
+    position: absolute;
+    right: 16px;
+    top: 8px;
+    border-radius: 6px;
+    background-color: transparent;
+    box-shadow: unset;
+    cursor: pointer;
+    padding: 0;
+    margin: 0;
+    border: 0;
+    color: transparent;
+    overflow: hidden;
+    outline: none!important;
+}
+
+#cboxClose:hover {
+    background-color: rgba(255,255,255,.2);
+}
+
+#cboxClose::before {
+    display: block;
+    width: 34px;
+    height: 34px;
+    background: url(/public/images/close.svg) center center no-repeat;
+    content: '';
+}
+
+div#cboxOverlay {
+    background-color: rgba(34,47,62,.75);
+    bottom: 0;
+    left: 0;
+    position: fixed;
+    right: 0;
+    top: 0;
+    z-index: 1;
+}
+
+.remove__avatar-item .img {
+    max-width: 100%;
+    height: 270px;
+}
+
+.remove__avatar-item .img img {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+}
+
+.remove__avatar-item .name {
+    margin: 15px 0;
+    color: #FFFFFF;
+}
+
+#colorbox.avatar__gallery::before {
+    display: none;
+}
+
+#colorbox.avatar__gallery {
+    position: fixed!important;
+    top: 50% !important;
+    transform: translateY(-50%);
+}
+
+#colorbox.avatar__gallery #cboxWrapper {
+    padding: 50px 0 0;
+}
+
+#colorbox.avatar__gallery .cboxPhoto {
+    object-fit: cover;
+    width: 100% !important;
+    height: 100% !important;
+}
+
+#cboxCurrent {
+    position: absolute;
+    top: 13px;
+    left: 15px;
+    color: #fff;
+}
+
+#cboxPrevious,
+#cboxNext {
+    position: absolute;
+    top: 9px;
+    border: none;
+    overflow: hidden;
+    border-radius: 0.4285rem;
+    cursor: pointer;
+    background: #344675;
+    background-image: linear-gradient(to bottom left,#62739f,#32405f,#2f406c);
+    background-size: 210% 210%;
+    background-position: 100% 0;
+    background-color: #344675;
+    transition: all .15s ease;
+    box-shadow: none;
+    color: #fff;
+    font-weight: 600;
+    text-align: center;
+    padding: 6px 20px;
+    font-size: .875rem;
+    line-height: 1.35em;
+}
+
+#cboxPrevious:not([data-action]):hover,
+#cboxNext:not([data-action]):hover {
+    box-shadow: 2px 2px 6px rgba(0,0,0,.4);
+    transform: translateY(-1px);
+    -webkit-transform: translateY(-1px);
+    background-color: #263148!important;
+    background-image: linear-gradient(to bottom left,#344675,#263148,#344675)!important;
+    background-image: -moz-linear-gradient(to bottom left,#344675,#263148,#344675)!important;
+    color: #fff;
+    outline: none;
+}
+
+#cboxPrevious:not([data-action]):focus,
+#cboxNext:not([data-action]):focus {
+    outline: none;
+    border: none;
+}
+
+#cboxPrevious {
+    left: 115px;
+}
+
+#cboxNext {
+    left: 220px;
+}
+
+.save-form {
+    position: fixed!important;
+    bottom: 15px;
+    right: 15px;
+}
+
+textarea.form-control {
+    max-height: 180px!important;
+}
+
+*::-webkit-scrollbar {
+    width: 6px!important;
+    height: 6px!important;
+}
+
+*::-webkit-scrollbar-track {
+    box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3)!important;
+}
+
+*::-webkit-scrollbar-thumb {
+    background-color: #505373!important;
+}
+
+.hidden-button {
+    position: relative;
+    color: #bfbfc5;
+    background-color: rgba(28,28,28,0);
+    border: none;
+    font-weight: 700;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.hidden-button .caret {
+    top: 14px;
+}
+
+#ticketModal {
+    padding-right: 6px;
+    background-color: rgba(34,47,62,.75);
+    bottom: 0;
+    left: 0;
+    position: fixed;
+    right: 0;
+    top: 0;
+}
+
+#ticketModal .modal-dialog {
+    max-width: 700px;
+}
+
+#ticketModal .card {
+    background-color: #2b3b4e;
+    border-radius: 0.2857rem;
+    overflow: hidden;
+    padding: 8px;
+}
+
+#ticketModal .card-header {
+    padding-top: 8px;
+}
+
+#ticketModal .card-body {
+    max-height: 50vh;
+    overflow-y: scroll;
+    background-color: #1e1e2e;
+    border-radius: 0.2857rem;
+}
+
+#ticketModal .msg {
+    background-color: #ff7883;
+    padding: 5px;
+    border-radius: 5px;
+    font-weight: 500;
+    color: #ffffff;
+    font-size: 12px;
+}
+
+#ticketModal .date-name {
+    display: flex;
+    gap: 8px;
+}
+
+#ticketModal .name {
+    font-size: 10px;
+    color: white;
+}
+
+#ticketModal .date {
+    font-size: 9px;
+}
+
+#period-form .period-select {
+    display: flex;
+    gap: 15px;
+}
+
+#period-form .form-group {
+    min-width: 200px;
+}
+
+.card .label-period,
+.ticket-count,
+#period-form .bootstrap-select.btn-group .dropdown-toggle .filter-option {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: hsla(0,0%,100%,.8);
+    font-weight: 400;
+}
+
+.bordered-title {
+    padding-bottom: 15px;
+    border-bottom: 2px solid hsla(0,0%,100%,.3);
+}
+
+div#ui-datepicker-div {
+    width: 267px;
+    padding: 0;
+    z-index: 1301!important;
+}
+
+.ui-widget {
+    font-family: 'Open Sans',sans-serif;
+    font-size: 1em;
+}
+
+.ui-datepicker th {
+    font-weight: 400;
+    font-size: 10px;
+}
+
+.ui-datepicker-header.ui-widget-header.ui-helper-clearfix.ui-corner-all {
+    background: none;
+    border: none;
+    border-bottom: 1px solid #dddddd;
+}
+
+.ui-datepicker-calendar thead {
+    border-bottom: 1px solid #dddddd;
+}
+
+.ui-state-default,
+.ui-widget-content .ui-state-default,
+.ui-widget-header .ui-state-default,
+.ui-button,
+html .ui-button.ui-state-disabled:hover,
+html .ui-button.ui-state-disabled:active {
+    border: none;
+    background: #fff;
+    font-weight: normal;
+    color: #000000;
+    border-radius: 50%;
+    text-align: center;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ui-state-active,
+.ui-widget-content .ui-state-active,
+.ui-widget-header .ui-state-active,
+a.ui-button:active,
+.ui-button:active,
+.ui-button.ui-state-active:hover {
+    border: none;
+    background: #000000;
+    font-weight: normal;
+    color: #ffffff;
+}
+
+.ui-state-hover,
+.ui-widget-content
+.ui-state-hover,
+.ui-widget-header .ui-state-hover,
+.ui-state-focus,
+.ui-widget-content .ui-state-focus,
+.ui-widget-header .ui-state-focus,
+.ui-button:hover,
+.ui-button:focus {
+    border: none;
+    background: #dcdcdc;
+    color: #000000;
+}
+
+.ui-state-highlight,
+.ui-widget-content .ui-state-highlight,
+.ui-widget-header .ui-state-highlight {
+    border: none;
+    background: #bfd5ff;
+    color: #000;
+}
+
+.ui-datepicker .ui-datepicker-prev, .ui-datepicker .ui-datepicker-next {
+    top: 8px;
+}
+
+a.ui-datepicker-next.ui-corner-all.ui-state-hover.ui-datepicker-next-hover {
+    background: none;
+    right: 2px;
+    top: 8px;
+    cursor: pointer;
+}
+
+.ui-datepicker .ui-datepicker-prev-hover {
+    left: 2px;
+    cursor: pointer;
+    background: none;
+}
+
+.ui-datepicker-title {
+    font-weight: 600;
+    padding: 5px;
+}
+
+.period-pagination {
+    gap: 15px;
+}
